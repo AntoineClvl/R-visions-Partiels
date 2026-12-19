@@ -8,3 +8,4 @@ Fiches de cours et corrigés (PDF) :
 | IN420 – Génie logiciel et BD | [IN420_Fiche_cours.pdf](Revisions_S7/IN420_Fiche_cours.pdf) | [IN420_Corriges.pdf](Revisions_S7/IN420_Corriges.pdf) |
 | IN450 – Intelligence artificielle | [IN450_Fiche_cours.pdf](Revisions_S7/IN450_Fiche_cours.pdf) | [IN450_Corrige.pdf](Revisions_S7/IN450_Corrige.pdf) |
 | SN420 – Programmation embarquée | [SN420_cours.pdf](Revisions_S7/SN420_cours.pdf) | [SN420_Corriges.pdf](Revisions_S7/SN420_Corriges.pdf) |
+| AU424 – Commande avancée | [AU424_Fiche_cours.pdf](Revisions_S7/AU424_Fiche_cours.pdf) | [AU424_Corriges.pdf](Revisions_S7/AU424_Corriges.pdf) |
