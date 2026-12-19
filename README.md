@@ -1,0 +1,10 @@
+# Révisions partiels S7
+
+Fiches de cours et corrigés (PDF) :
+
+| Matière | Fiche de cours | Corrigés |
+|---|---|---|
+| IN422 – Algorithmique avancée | [IN422_Fiche_cours.pdf](Revisions_S7/IN422_Fiche_cours.pdf) | [IN422_Corriges.pdf](Revisions_S7/IN422_Corriges.pdf) |
+| IN420 – Génie logiciel et BD | [IN420_Fiche_cours.pdf](Revisions_S7/IN420_Fiche_cours.pdf) | [IN420_Corriges.pdf](Revisions_S7/IN420_Corriges.pdf) |
+| IN450 – Intelligence artificielle | [IN450_Fiche_cours.pdf](Revisions_S7/IN450_Fiche_cours.pdf) | [IN450_Corrige.pdf](Revisions_S7/IN450_Corrige.pdf) |
+| SN420 – Programmation embarquée | – | [SN420_Corriges.pdf](Revisions_S7/SN420_Corriges.pdf) |
