@@ -9,4 +9,4 @@ Fiches de cours et corrigés (PDF) :
 | IN450 – Intelligence artificielle | [IN450_Fiche_cours.pdf](Revisions_S7/IN450_Fiche_cours.pdf) | [IN450_Corrige.pdf](Revisions_S7/IN450_Corrige.pdf) |
 | SN420 – Programmation embarquée | [SN420_cours.pdf](Revisions_S7/SN420_cours.pdf) | [SN420_Corriges.pdf](Revisions_S7/SN420_Corriges.pdf) |
 | AU424 – Commande avancée | [AU424_Fiche_cours.pdf](Revisions_S7/AU424_Fiche_cours.pdf) | [AU424_Corriges.pdf](Revisions_S7/AU424_Corriges.pdf) |
-| AU426 – MPC et systèmes robotiques | [AU426_Fiche_cours.pdf](Revisions_S7/AU426_Fiche_cours.pdf) | [AU426_Corriges.pdf](Revisions_S7/AU426_Corriges.pdf) · [AU426_Annales_corrigees.pdf](Revisions_S7/AU426_Annales_corrigees.pdf) |
+| AU426 – MPC et systèmes robotiques | [AU426_Fiche_cours.pdf](Revisions_S7/AU426_Fiche_cours.pdf) | [AU426_Corriges.pdf](Revisions_S7/AU426_Corriges.pdf) · [AU426_Annales_corrigees.pdf](Revisions_S7/AU426_Annales_corrigees.pdf) · [AU426_Trajectoires.pdf](Revisions_S7/AU426_Trajectoires.pdf) |
